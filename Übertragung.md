@@ -1,4 +1,6 @@
-# Kabelgebunden
+# Technik
+
+## Kabelgebunden
 
 ### Ethernet
 
@@ -13,7 +15,7 @@
 * Beispiele:
   * http://arduino.cc/en/Main/ArduinoWiFiShield
 
-# Funk
+## Funk
 
 ### ESP8266
 
@@ -66,3 +68,21 @@
 * Nachteile:
   * Protokoll für Sensornetz muss selbst entwickelt werden
   * Einbindung in bestehende Infrastruktur nur über zusätzlichen Gateway möglich
+
+# Protokolle
+
+### MQTT
+
+* Verbreitet sich gerade bei IoT Bewegung
+* http://mqtt.org/
+* Server/Broker
+  * http://mosquitto.org/
+* Client
+  * https://eclipse.org/paho/
+* Vorträge/Folien
+  * http://de.slideshare.net/PeterREgli/mq-telemetry-transport
+  * http://de.slideshare.net/Angelo.Corsaro/whats-the-right-messaging-standard-for-the-iot
+
+### HTTP mit CSV, JSON, BSON content representation
+
+### ProtocolBuffers, etc.pp
