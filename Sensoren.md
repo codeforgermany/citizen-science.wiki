@@ -102,7 +102,7 @@ leer
   * Quellen:
  	* Datenblatt: http://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/GP2Y1010AU.pdf
  	* Arduino + Sensor (Code und Verdrahtung): http://sensorapp.net/sharp-dust-sensor-and-arduino/
-* Grove - Dust Sensor
+* Grove - Dust Sensor / eigentlich ein PPD42NS
   * Kurzbeschreibung: "Grove is a modulated, ready-to-use tool set. Much like Lego, it takes a building block approach to assembling electronics." Quelle: http://www.seeedstudio.com/wiki/GROVE_System
   * Der Dust Sensor ist ein Sensor zum messen von Teilchen die größer 1µm sind
   * Der Sensor muss immer aufgehangen werden (siehe oberen beiden Bilder: http://www.howmuchsnow.com/arduino/airquality/grovedust/)
@@ -116,6 +116,8 @@ leer
  	* Wiki Artikel zum Sensor + Arduino Beispiel: http://www.seeedstudio.com/wiki/Grove_-_Dust_Sensor
  	* Artikel Grove Dust Sensor + Arduino vs 290$ Messgerät: http://www.howmuchsnow.com/arduino/airquality/grovedust/
  	* Bauanleitung Air Quality Test Box (Arduino comatible+ Grove Dust Sensor): http://www.instructables.com/id/Air-Quality-Test-Box/    +  https://github.com/Seeed-Studio/Air_Quality_Test_Box
+  * Beschaffung:
+        * z.B. http://www.aliexpress.com/item/SHINYEI-dust-sensor-PPD42NS-PPD4NS-PPD42NJ-dust-sensor-with-cable/32305336628.html -- € 12,57 / Stück
 
 # Lärm:
 
