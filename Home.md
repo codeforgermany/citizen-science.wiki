@@ -11,9 +11,9 @@ Wasserqualität:
 (Wasserkits) bestellen
 
 Allgem. Sensoren:
-Heatmap mit Sensordaten (Freifunk) (Chemnitz)
+- Heatmap mit Sensordaten (Freifunk) (Chemnitz)
 
 Feinstaub:
-Köln, Berlin, Stuttgart
+- Sensoren im selbstbau für Feinstaubmessungen (Köln, Berlin, Stuttgart)
 
 
