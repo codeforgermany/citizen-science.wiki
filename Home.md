@@ -15,6 +15,6 @@ Allgem. Sensoren:
 - Heatmap mit Sensordaten (Freifunk) (Chemnitz)
 
 Feinstaub:
-- Sensoren im selbstbau für Feinstaubmessungen (Köln, Berlin, Stuttgart)
+- Sensoren im selbstbau für Feinstaubmessungen (Köln, Berlin, Stuttgart, Leipzig)
 
 
