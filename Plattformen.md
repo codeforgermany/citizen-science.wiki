@@ -59,7 +59,7 @@
   * Der ESP8266 kostet je nach Ausführung zwischen 3 bis 10 Euro und bietet WLAN (802.11 b/g/n incl. WPA2) an
   * Der ESP kann als Webclient, als auch als Webserver agieren (leider kein https)
   * Für den ESP gibt es die offene Firmware NodeMCU, die es ermöglicht in LUA programme zu schreiben (http://nodemcu.com/index_en.html)
-  * Achtung: der ESP8266 darf nur mit 3,3V betrieben werden!! somit steigt der Aufwand, da Arduino und Grove-Dust mit 5V arbeiten
+  * Achtung: der ESP8266 darf nur mit 3,3V betrieben werden!! somit steigt der Aufwand, da Arduino und Grove-Dust mit 5V arbeiten (Abhilfe schafft ein UART PL2303HX Konverter mit 3 und 5V Anschluss (3-4 Euro z.b. http://www.ebay.de/itm/301443741222)
   * Quellen: 
  	* Übersichtsartikel: https://www.mikrocontroller.net/articles/ESP8266
  	* Vorträge: https://wiki.attraktor.org/File:ESP8266_Vortrag_Attraktor_Teil_1.pdf   und  https://wiki.attraktor.org/File:ESP8266_Vortrag_Attraktor_Teil_2.pdf
