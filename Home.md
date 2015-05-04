@@ -22,7 +22,7 @@ _Sensoren im selbstbau für Feinstaubmessungen_
 
 ### Leipzig
 #### Projektvorschlag:
-1. Wir wollen ein (mobiles) Feinstaubmessgerät bauen. Das Gerät soll sehr simpel gehalten werden. Es verbindet sich zu einem WLAN und sendet darüber seine gemessenen Werte an eine API im Internet. Dabei ist es egal, ob das Gerät auf dem Balkon liegt (und das heimische WLAN nutzt) oder per Tethering des Smartphones von unterwegs die Messwert versendet. _Erste Testes zwischen Arduino und Grove Dust Sensor waren bereits erfolgreich. Die alternative Firmware "nodemcu" wurde bereits auf einem ESP8226 installiert und ein Test als HTTP-Server verlief ebenfalls erfolgreich.
+1. Wir wollen ein (mobiles) Feinstaubmessgerät bauen. Das Gerät soll sehr simpel gehalten werden. Es verbindet sich zu einem WLAN und sendet darüber seine gemessenen Werte an eine API im Internet. Dabei ist es egal, ob das Gerät auf dem Balkon liegt (und das heimische WLAN nutzt) oder per Tethering des Smartphones von unterwegs die Messwert versendet. _Erste Testes zwischen Arduino und Grove Dust Sensor waren bereits erfolgreich. Die alternative Firmware "nodemcu" wurde bereits auf einem ESP8226 installiert und ein Test als HTTP-Server verlief ebenfalls erfolgreich._
 
 2. Zur API haben wir uns noch keine Gedanken gemacht. Es soll eine Django-Webanwendung werden, welche die gemessenen Werte aller Teilnehmer visualisiert. Wenn es bereits in einem anderen LAB eine API gibt, würden auch diese verwenden.
 
