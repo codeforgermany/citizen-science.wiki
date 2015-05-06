@@ -2,6 +2,7 @@
 ### Weather Meters
 
 * https://www.sparkfun.com/products/8942
+* https://learn.sparkfun.com/tutorials/weather-station-wirelessly-connected-to-wunderground
 * Technische Daten:
   * Windrichtung in 16 Abstufungen
   * Windgeschwindigkeit
