@@ -30,6 +30,9 @@
 * Nachteile:
   * Kommunikationsprotokoll ist proprietär
   * Nicht für außen/im Freien geeignet oder bei zu hoher Luftfeuchtigkeit geeignet!
+* Quelle
+  * watterott: ca. 11€ http://www.watterott.com/de/DHT22-temperature-humidity-sensor-extras
+  * ebay: ca. 5-6€
 
 ### DS18B20
 
@@ -42,8 +45,13 @@
   * Daten: 9 bis 12 Bit (einstellbar)
   * Messzeit: 93.75ms bis 750ms (Je nach Datenbreite)
   * Strom:
-	* Aktiv: 1 mA
-	* Standby: 750 nA
+    * Aktiv: 1 mA
+    * Standby: 750 nA
+* Vorteile
+* Nachteile
+* Quellen
+  * exp-tech: 4,35€ http://www.exp-tech.de/ds18b20-digital-temperature-sensor-extras
+  * ebay: ab 2€ teilweise sogar wasserdicht mit Kabel
 
 ### HYT-221
 
@@ -54,15 +62,17 @@
   * Temperaturbereich: -40 bis 125°C
   * Luftfeuchtigkeit: 0 bis 100%
   * Strom:
-     * Aktiv: 22uA (bei 1Hz Messrate); max 850uA
-     * Standby: < 1uA
-  * Vorteile:
-     * Sehr guter und sehr schneller (kein gleitender Mittelwer) Sensor
-     * I2C-Kommunikation
-     * Kann problemlos auch im Freien benutzt werden
-  * Nachteile:
-     * Leider recht teuer
-
+    * Aktiv: 22uA (bei 1Hz Messrate); max 850uA
+    * Standby: < 1uA
+* Vorteile:
+  * Sehr guter und sehr schneller (kein gleitender Mittelwer) Sensor
+  * I2C-Kommunikation
+  * Kann problemlos auch im Freien benutzt werden
+* Nachteile:
+  * Leider recht teuer
+  * Nur Luftfeuchtigkeit
+* Quellen
+  * Voelkner ca. 27€ http://www.voelkner.de/products/207755/Feuchte-und-Temperaturesensor-digital-Hyt-221.html
 
 # Luftdruck
 
