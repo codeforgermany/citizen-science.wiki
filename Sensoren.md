@@ -33,6 +33,7 @@
 * Quelle
   * watterott: ca. 11€ http://www.watterott.com/de/DHT22-temperature-humidity-sensor-extras
   * ebay: ca. 5-6€
+  * amazon: 7,99€ http://www.amazon.de/SparkFun-SEN-10167-Feuchte-und-Temperatur-Sensor-DHT22/dp/B005A9KJ4I
 
 ### DS18B20
 
