@@ -23,6 +23,17 @@
 * http://de.wikipedia.org/wiki/Short_Range_Devices
 * http://www.bundesnetzagentur.de/
 
+**dBm <-> mW**
+
+P<sub>(mW)</sub> = 1mW · 10<sup>(P<sub>(dBm)</sub>/ 10)</sup>
+
+dBm | mW
+----|--------
+10  | 10.00
+13  | 19.95
+20  | 100.00
+
+
 ### ESP8266
 
 * Seit Mitte/Ende 2014 neuer Stern -> mit 2-10 Euro sehr preiswert
