@@ -17,6 +17,12 @@
 
 ## Funk
 
+**Infos**
+
+* http://de.wikipedia.org/wiki/ISM-Band
+* http://de.wikipedia.org/wiki/Short_Range_Devices
+* http://www.bundesnetzagentur.de/
+
 ### ESP8266
 
 * Seit Mitte/Ende 2014 neuer Stern -> mit 2-10 Euro sehr preiswert
