@@ -2,6 +2,33 @@
 
 # Batterie/Akku
 
+* [Battery Technologies](https://learn.sparkfun.com/tutorials/battery-technologies) (sparkfun)
+
+### Nickel Metal Hydride(NiMH)
+
+* Eigenschaften
+  * Verschiedene Bauformen: AA, AAA
+  * Spannung: 1.2V
+  * Temperatur: -20..ToDo°C
+* Vorteil
+  * Ladeansteuerung sehr einfach
+  * Preiswert
+* Nachteil
+  * Geringere Energiedichte als LiPo
+  * Bestimmung des genauen Ladestands so gut wie unmöglich
+* Links
+  * http://nimh-akku-test.info/
+
+### Lithium Polymer(LiPo)
+
+* Eigenschaften
+  * Spannung: 3.7V
+  * Temperatur: 
+* Vorteile
+  * Hohe Energiedichte
+* Nachteile
+  * Ladesteuerung komplizierter und teurer als bei NiMH
+
 # Ladegerät/Modul
 
 ### DAYPOWER M-LL-TP4056
