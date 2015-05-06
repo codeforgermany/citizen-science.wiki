@@ -1,3 +1,20 @@
+# Wetter
+### Weather Meters
+
+* https://www.sparkfun.com/products/8942
+* Technische Daten:
+  * Windrichtung in 16 Abstufungen
+  * Windgeschwindigkeit
+  * Niederschlag je 0.2794mm
+* Vorteile
+  * 3 Sensoren enthalten
+  * Leicht zu montieren
+* Nachteil
+  * Werte müssen selbst ausgelesen werden (kein I2C, TWI, ...)
+  * Niederschlag und Windgeschwindigkeit durch zählen von Schaltvorgängen -> Mikrocontroller immer an (eventuell Interrupts)
+* Quellen
+  * Watterott(ca. 75€): http://www.watterott.com/de/Wetter-Messeinheit
+
 # Temperatur/Luftfeuchtigkeit:
 ### DHT22
 
