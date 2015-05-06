@@ -75,6 +75,10 @@
   * Einbindung in bestehende Infrastruktur nur über zusätzlichen Gateway möglich
 * Libs
   * https://github.com/LowPowerLab/RFM69
+    * Node und Gateway möglich
+  * http://www.airspayce.com/mikem/arduino/RadioHead/
+    * Node und Gateway möglich
+    * Mesh Funktion
 
 # Protokolle
 
