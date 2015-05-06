@@ -51,7 +51,8 @@
 * Nachteile
 * Quellen
   * exp-tech: 4,35€ http://www.exp-tech.de/ds18b20-digital-temperature-sensor-extras
-  * ebay: ab 2€ teilweise sogar wasserdicht mit Kabel
+  * ebay: ab 2€ mit Kabel und wasserdicht
+  * reichelt: 1,65€ 
 
 ### HYT-221
 
@@ -117,6 +118,8 @@ leer
   * Sehr geringer Stromverbrauch
 * Nachteile:
   * Nicht für 5V Arduino geeignet
+* Quelle:
+  * exp-tech: 5,76€ http://www.exp-tech.de/adafruit-tsl2561-digitaler-lichtsensor
 
 # Luftverschmutzung und Feinstaub
 
