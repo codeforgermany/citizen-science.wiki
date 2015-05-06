@@ -18,15 +18,16 @@ Anmerkung: Bitte unter die Themen die gewünschte Hardware packen (im Idealfall 
 _Sensoren im selbstbau für Feinstaubmessungen_ 
 ### Köln
 Im Rahmen von Stoppt den Gürtel (http://deinefreunde.koeln/verkehr/niehler-guertel/) ist die Überlegung eine mobile Messstation entlang der jetzigen Strecke und an einem Abschnitt, der jetzt schon als Strasse genutzt wird zu bauen, um die Messwerte vergleichen zu können. Da es mit den Stromanschlüssen an der Strasse eng ist, sollte man Solarmodule nutzen (http://www.electan.com/wireless-sensor-node-solar-kit-p-3188-en.html) -> 
-*bzw. auch in Einzelteilen und mit mehr Leistung: 
- *(http://www.exp-tech.de/seeed-studio-grove-xbee-carrier)
- *(http://www.exp-tech.de/seeed-studio-2w-solar-panel-81x181)
- *(http://www.exp-tech.de/lipo-akku-4400mah)
-*Die Station sollte haben
- *Feinstaub (http://www.exp-tech.de/seeed-studio-grove-dust-sensor) dafür brauch man aber noch die richtige Spannung: (http://www.exp-tech.de/sparkfun-ncp1402-5v-step-up-breakout-prt-10968)
- *Temperatur/Luftfeuchtigkeit (http://www.amazon.de/SparkFun-SEN-10167-Feuchte-und-Temperatur-Sensor-DHT22/dp/B005A9KJ4I)
- *Mikrophon/Lautstärkemessung (http://www.exp-tech.de/adafruit-electret-microphone-amplifier-max4466-with-adjustable-gain)
- *Datenerfassung auf SDCard (optional)
+bzw. auch in Einzelteilen und mit mehr Leistung: 
+ - (http://www.exp-tech.de/seeed-studio-grove-xbee-carrier)
+ - (http://www.exp-tech.de/seeed-studio-2w-solar-panel-81x181)
+ - (http://www.exp-tech.de/lipo-akku-4400mah)
+
+Die Station sollte haben:
+ - Feinstaub (http://www.exp-tech.de/seeed-studio-grove-dust-sensor) dafür brauch man aber noch die richtige Spannung: (http://www.exp-tech.de/sparkfun-ncp1402-5v-step-up-breakout-prt-10968)
+ - Temperatur/Luftfeuchtigkeit (http://www.amazon.de/SparkFun-SEN-10167-Feuchte-und-Temperatur-Sensor-DHT22/dp/B005A9KJ4I)
+ - Mikrophon/Lautstärkemessung (http://www.exp-tech.de/adafruit-electret-microphone-amplifier-max4466-with-adjustable-gain)
+ - Datenerfassung auf SDCard (optional)
 
 Im besten Fall werden die Daten direkt übertragen, damit bei "Verlust" der "wild" angebrachten Module wenigsten noch die Daten gerettet sind:
   - Entweder über WLAN und Router in der Nähe mit einem Modul vom Solarboard Anbieter (http://www.exp-tech.de/xbee-module-zb-series-2-2mw-with-wire-antenna-xb24-z7wit-004) oder die günstige und Stromfressendere Variante ESP8266 _(Ebay)_
