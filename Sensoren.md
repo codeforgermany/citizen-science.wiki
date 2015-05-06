@@ -78,7 +78,22 @@
 
 # Luftdruck
 
-leer
+### BMP180 Breakout
+
+* https://www.sparkfun.com/products/11824
+* Technische Details
+  * I2C
+  * Spannung: 1.8V bis 3.6V
+  * Zusätzlicher Temperatursensor
+* Vorteile
+  * Kein Spannungswandler
+  * Temperatursensor
+* Nachteil
+  * Kann nicht an 5V verwendet werden
+* Quelle
+  * exp-tech: 11,25€ http://www.exp-tech.de/sensoren/barometer/sparkfun-barometric-pressure-sensor-bmp180-breakout-barometer-drucksensor
+  * ebay(deutschand): 6,39€ http://www.ebay.de/itm/GY-68-BMP180-BOSCH-Temperature-Pressure-Sensor-Modules-SE01005-/271548668052
+
 
 # Lichtverschmutzung:
 
