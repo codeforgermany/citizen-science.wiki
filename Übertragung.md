@@ -45,34 +45,36 @@
 
 ### RFM69
 
-  * http://www.mikrocontroller.net/articles/RFM69
-  * Technische Daten:
-    * Spannung: 1.8 bis 3.6V
-    * Max. Datenrate: 300 kbit/s
-    * Frequenz: 433MHz oder 868MHz
-    * Sendeleistung:
-      * RFM69CW: 13dBm
-      * RFM69HCW: 20dBm (in Deutschland nicht einsetzbar, siehe http://de.wikipedia.org/wiki/Short_Range_Devices)
-    * Empfindlichkeit: -120dB
-    * Strom:
-      * Standby: 0.1uA
-      * Empfangen: 16mA
-      * Senden: 45mA
-    * SPI
-    * AES-Verschlüsselung
-    * CRC
-    * 66 Byte FIFO
-    * Temperatur: -40 bis 85°C
-  * Quellen:
-    * RFM69CW (Pollin: 4.60€)
-    * RFM69HCW (Pollin: 5,85€)
-  * Vorteile:
-    * Je nach Frequenz größere Entfernungen überbrückbar
-    * Stromsparend
-    * Antenne relativ einfach möglich (Stückdrat mit Länge x)
-  * Nachteile:
-    * Protokoll für Sensornetz muss selbst entwickelt werden
-    * Einbindung in bestehende Infrastruktur nur über zusätzlichen Gateway möglich
+* http://www.mikrocontroller.net/articles/RFM69
+* Technische Daten:
+  * Spannung: 1.8 bis 3.6V
+  * Max. Datenrate: 300 kbit/s
+  * Frequenz: 433MHz oder 868MHz
+  * Sendeleistung:
+    * RFM69CW: 13dBm
+    * RFM69HCW: 20dBm (in Deutschland nicht einsetzbar, siehe http://de.wikipedia.org/wiki/Short_Range_Devices)
+  * Empfindlichkeit: -120dB
+  * Strom:
+    * Standby: 0.1uA
+    * Empfangen: 16mA
+    * Senden: 45mA
+  * SPI
+  * AES-Verschlüsselung
+  * CRC
+  * 66 Byte FIFO
+  * Temperatur: -40 bis 85°C
+* Quellen:
+  * RFM69CW (Pollin: 4.60€)
+  * RFM69HCW (Pollin: 5,85€)
+* Vorteile:
+  * Je nach Frequenz größere Entfernungen überbrückbar
+  * Stromsparend
+  * Antenne relativ einfach möglich (Stückdrat mit Länge x)
+* Nachteile:
+  * Protokoll für Sensornetz muss selbst entwickelt werden
+  * Einbindung in bestehende Infrastruktur nur über zusätzlichen Gateway möglich
+* Libs
+  * https://github.com/LowPowerLab/RFM69
 
 # Protokolle
 
