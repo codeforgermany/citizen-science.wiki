@@ -73,6 +73,8 @@ Ergänzend gibt existiert eine [JavaScript-basierter Client](https://github.com/
 Sensordaten grafisch darstellen kann. Diese Anwendung ist ebenfalls
 Open Source und für mobile optimiert und getestet.
 
+* [Python Client](https://geopython.github.io/OWSLib/)
+
 
 # Anmerkungen
 
