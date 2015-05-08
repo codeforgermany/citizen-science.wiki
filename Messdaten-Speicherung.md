@@ -54,5 +54,10 @@ Wir (Code for Chemnitz) haben uns folgende Ideen, zur Umsetzung einer dezentrale
 # Next Step
 
 * Wir (OK Lab Chemnitz) probieren aus, wie sich MongoDB dafür eignet - Last-Tests, wenn 100te Knoten darauf schreiben - Lese-Performance
+  * Argumente gegen MongoDB: https://www.andreas-jung.com/contents/goodbye-mongodb http://www.heise.de/security/meldung/Studenten-entdecken-Tausende-offene-Firmen-Datenbanken-im-Internet-2545183.html
+  * Alternativen: 
+     * http://www.rethinkdb.com/
+     * http://pouchdb.com/
+     * https://couchdb.apache.org/
 * Wie erstellt man geschickt Dumps der Daten?
 * Vorschläge über alternative Möglichkeiten einer verteilten Datenbank, die auch keinerlei Konsistenzen innerhalb beachten muss, sind gerne gesehen
