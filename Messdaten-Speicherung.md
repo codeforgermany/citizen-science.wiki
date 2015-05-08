@@ -59,5 +59,6 @@ Wir (Code for Chemnitz) haben uns folgende Ideen, zur Umsetzung einer dezentrale
      * http://www.rethinkdb.com/
      * http://pouchdb.com/
      * https://couchdb.apache.org/
+     * https://lucene.apache.org/solr
 * Wie erstellt man geschickt Dumps der Daten?
 * Vorschläge über alternative Möglichkeiten einer verteilten Datenbank, die auch keinerlei Konsistenzen innerhalb beachten muss, sind gerne gesehen
