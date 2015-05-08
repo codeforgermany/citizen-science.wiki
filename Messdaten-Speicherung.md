@@ -65,7 +65,7 @@ Wir (Code for Chemnitz) haben uns folgende Ideen, zur Umsetzung einer dezentrale
 
 # Alternative: SOS
 
-von [**@tbsprs**](https://github.com/tbsprs): Ich möchte an dieser Stelle darauf hinweisen, dass es einen Standard
+von [**@johnjohndoe**](https://github.com/johnjohndoe): Ich möchte an dieser Stelle darauf hinweisen, dass es einen Standard
 für die Verwaltung von Sensor-Messdaten gibt. Dieser heißt Sensor
 Observation Service (SOS) [1] und wurde vom Open Geospatial Consortium
 (OGC) veröffentlicht. Das sind die Leute, die auch Standards wie WFS
