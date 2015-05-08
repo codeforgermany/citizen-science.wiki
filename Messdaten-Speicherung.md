@@ -51,18 +51,6 @@ Wir (Code for Chemnitz) haben uns folgende Ideen, zur Umsetzung einer dezentrale
 * Verteiltheit besser skalierbar - jeder kann vorerst mit eigener Instanz starten und es sollte eventuell ein Weg gefunden werden alle einzelnen Instanzen über eine Wrapper-Instanz anzusprechen
 * Lokale Verfügbarkeit: Aufsetzen - Gewünschte Dumps einspielen - Daten nutzen
 
-# Next Step
-
-* Wir (OK Lab Chemnitz) probieren aus, wie sich ~~MongoDB~~ dafür eignet - Last-Tests, wenn 100te Knoten darauf schreiben - Lese-Performance
-  * Argumente gegen MongoDB: https://www.andreas-jung.com/contents/goodbye-mongodb http://www.heise.de/security/meldung/Studenten-entdecken-Tausende-offene-Firmen-Datenbanken-im-Internet-2545183.html
-  * Alternativen: 
-     * http://www.rethinkdb.com/
-     * http://pouchdb.com/
-     * https://couchdb.apache.org/
-     * https://lucene.apache.org/solr
-* Wie erstellt man geschickt Dumps der Daten?
-* Vorschläge über alternative Möglichkeiten einer verteilten Datenbank, die auch keinerlei Konsistenzen innerhalb beachten muss, sind gerne gesehen
-
 # Alternative: SOS
 
 von [**@johnjohndoe**](https://github.com/johnjohndoe): Ich möchte an dieser Stelle darauf hinweisen, dass es einen Standard
@@ -84,3 +72,18 @@ Vortrags](https://www.youtube.com/watch?v=Ns0mzg-oqoo), der ähnlich zum Worksho
 Ergänzend gibt existiert eine [JavaScript-basierter Client](https://github.com/52North/js-sensorweb-client), der die
 Sensordaten grafisch darstellen kann. Diese Anwendung ist ebenfalls
 Open Source und für mobile optimiert und getestet.
+
+
+# Anmerkungen
+
+* Wir (OK Lab Chemnitz) probieren aus, wie sich ~~MongoDB~~ dafür eignet - Last-Tests, wenn 100te Knoten darauf schreiben - Lese-Performance
+  * Argumente gegen MongoDB: https://www.andreas-jung.com/contents/goodbye-mongodb http://www.heise.de/security/meldung/Studenten-entdecken-Tausende-offene-Firmen-Datenbanken-im-Internet-2545183.html
+  * Alternativen: 
+     * http://www.rethinkdb.com/
+     * http://pouchdb.com/
+     * https://couchdb.apache.org/
+     * https://lucene.apache.org/solr
+* Wie erstellt man geschickt Dumps der Daten?
+* Vorschläge über alternative Möglichkeiten einer verteilten Datenbank, die auch keinerlei Konsistenzen innerhalb beachten muss, sind gerne gesehen
+* SOS als Schnittstelle sehr gut, muss aber nicht zwingend auch die Persistenzschicht sein
+* Feinstaub API (Stuttgart, Django, Django-Rest) https://github.com/opendata-stuttgart/feinstaub-api
