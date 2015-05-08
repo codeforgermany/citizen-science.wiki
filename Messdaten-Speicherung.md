@@ -62,3 +62,35 @@ Wir (Code for Chemnitz) haben uns folgende Ideen, zur Umsetzung einer dezentrale
      * https://lucene.apache.org/solr
 * Wie erstellt man geschickt Dumps der Daten?
 * Vorschläge über alternative Möglichkeiten einer verteilten Datenbank, die auch keinerlei Konsistenzen innerhalb beachten muss, sind gerne gesehen
+
+# Alternative: SOS
+
+von ™**@tbsprs**](https://github.com/tbsprs): Ich möchte an dieser Stelle darauf hinweisen, dass es einen Standard
+für die Verwaltung von Sensor-Messdaten gibt. Dieser heißt Sensor
+Observation Service (SOS) [1] und wurde vom Open Geospatial Consortium
+(OGC) veröffentlicht. Das sind die Leute, die auch Standards wie WFS
+und WMS verzapft haben.
+
+> Der Vorteil des SOS ist, dass Sensordaten – gleich welcher Art – in einem einheitlichen Format und über standardisierte Operationen im Internet verfügbar werden und somit der webbasierte Zugriff auf Sensordaten vereinfacht wird.
+
+Ich weiß, dass die Dokumente [2] etwas sperrig sind - und XML
+abschreckend. Aber da ich vor kurzem einen Workshop zu diesem Thema
+besucht habe, bin ich sehr angetan von SOS. Der Workshop wurde von
+52North auf der FOSSGIS veranstaltet, die eine Referenzimplementierung
+für SOS in Java [3] geschrieben haben. Diese ist Open Source [4]. Zu
+dieser Server-Komponente gibt es noch einen Proxy [5], der eine
+REST-Schnittstelle [6] abbildet. Hier gibt es eine Aufzeichnung eines
+Vortrags, der ähnlich zum Workshop ist [7].
+Ergänzend gibt existiert eine JavaScript-basierter Client [8], der die
+Sensordaten grafisch darstellen kann. Diese Anwendung ist ebenfalls
+Open Source und für mobile optimiert und getestet.
+
+____
+[1] http://de.wikipedia.org/wiki/Sensor_Observation_Service
+[2] http://www.opengeospatial.org/standards/sos
+[3] http://52north.org/communities/sensorweb/sos/
+[4] https://github.com/52North/SOS
+[5] https://github.com/52North/restful-timeseries-proxy
+[6] http://52north.org/communities/sensorweb/sosREST/index.html
+[7] https://www.youtube.com/watch?v=Ns0mzg-oqoo
+[8] https://github.com/52North/js-sensorweb-client
