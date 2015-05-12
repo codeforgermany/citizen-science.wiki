@@ -166,4 +166,5 @@ https://www.rutronik24.com/product/microchip/rn2483-irm/6917341.html
 * Arduino _(müssen uns noch auf ein geeignetes Model einigen)_
 * USB Powerbank _(suchen noch eine raus)_
 * diverse Kabel +  evtl Breadboards (http://www.ebay.de/itm/120pcs-20cm-2-54mm-1pin-Jumper-Wire-Dupont-Cable-for-Arduino-/161099050167?pt=LH_DefaultDomain_77&hash=item2582406cb7  +  http://www.amazon.de/Steckbrett-Breadboard-Experimentierboard-Steckplatine-Kontakte-BB400/dp/B009P04XG8/ref=pd_bxgy_ce_text_z ) 
-
+#### bitte bestellen:
+ 2 x http://www.amazon.de/RAVPower%C2%AE-10400mAh-Zusatzakku-Ladeger%C3%A4t-Smartphones/dp/B00B2XPJZU/ref=zg_bs_5520535031_2
