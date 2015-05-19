@@ -146,8 +146,8 @@ Das Board:
 Die Station sollte haben:
  - 2x Feinstaub (http://www.exp-tech.de/seeed-studio-grove-dust-sensor) dafür brauch man aber noch die richtige Spannung: (http://www.exp-tech.de/sparkfun-ncp1402-5v-step-up-breakout-prt-10968)
  - Temperatur/Luftfeuchtigkeit 2x (http://www.ebay.de/itm/DHT21-AM2301-Digital-Temperature-Humidity-Sensor-SHT11-SHT15-For-Arduino-UNO-R3-/251757454966?pt=LH_DefaultDomain_77&hash=item3a9de9e676)
- - Mikrophon/Lautstärkemessung (http://www.exp-tech.de/adafruit-electret-microphone-amplifier-max4466-with-adjustable-gain)
- - Datenerfassung auf SDCard (optional)
+ - 2x Mikrophon/Lautstärkemessung (http://www.exp-tech.de/adafruit-electret-microphone-amplifier-max4466-with-adjustable-gain)
+ - 2x Datenerfassung auf SDCard (optional) (http://www.ebay.de/itm/1x-Arduino-Micro-Speicher-SD-TF-Karte-Memory-Shield-Module-SPI-Reader-Neu-HOT-/111494183443?pt=LH_DefaultDomain_77&hash=item19f5923a13)
 
 Im besten Fall werden die Daten direkt übertragen. Damit bei "Verlust" der "wild" angebrachten Module wenigsten noch die Daten gerettet sind braucht man Sender mit bis zu 1KM Reichweite:
   - 3x (http://www.ebay.de/itm/400446213622)
