@@ -129,21 +129,30 @@ Für die ersten Tests nicht unbedingt notwendig.
 ## Feinstaub:
 _Sensoren im selbstbau für Feinstaubmessungen_ 
 ### Köln
-Im Rahmen von Stoppt den Gürtel (http://deinefreunde.koeln/verkehr/niehler-guertel/) ist die Überlegung eine mobile Messstation entlang der jetzigen Strecke und an einem Abschnitt, der jetzt schon als Strasse genutzt wird zu bauen, um die Messwerte vergleichen zu können. Da es mit den Stromanschlüssen an der Strasse eng ist, sollte man Solarmodule nutzen (http://www.electan.com/wireless-sensor-node-solar-kit-p-3188-en.html) -> 
-bzw. auch in Einzelteilen und mit mehr Leistung: 
- - (http://www.exp-tech.de/seeed-studio-grove-xbee-carrier)
- - (http://www.exp-tech.de/seeed-studio-2w-solar-panel-81x181)
- - (http://www.exp-tech.de/lipo-akku-4400mah)
+Im Rahmen von Stoppt den Gürtel (http://deinefreunde.koeln/verkehr/niehler-guertel/) ist die Überlegung eine mobile Messstation entlang der jetzigen Strecke und an einem Abschnitt, der jetzt schon als Strasse genutzt wird zu bauen, um die Messwerte vergleichen zu können. Da es mit den Stromanschlüssen an der Strasse eng ist, sollte man Solarmodule nutzen: 
+ - 2X (http://www.exp-tech.de/adafruit-usb-dc-solar-lithium-ion-polymer-charger-v2)
+ - 2x (http://www.reichelt.de/NTC-10K-0-2/3/index.html?&ACTION=3&LA=446&ARTICLE=151255&artnr=NTC+10K+0%2C2&SEARCH=10K+NTC+thermistor)
+ - 2x (http://www.exp-tech.de/seeed-studio-2w-solar-panel-81x181)
+ - 2x (http://www.exp-tech.de/lipo-akku-4400mah)
+ - 1X (http://www.exp-tech.de/electronic-brick-acs712-stromsensor)
+ - 4x (http://www.exp-tech.de/jst-ph-akku-verlaengerungskabel-500mm)
+ - 2x (http://www.exp-tech.de/adafruit-switched-jst-ph-2-pin-smt-right-angle-breakout-board)
+ - 2x (http://www.flikto.de/products/pololu-5v-step-up-step-down-voltage-regulator-s10v4f5)
+ - 1x (http://www.ebay.de/itm/5xMicro-USB-A-Female-Breakout-Board-Modul-5V-Power-2-54mm-Header-Rot-/181743129715?pt=LH_DefaultDomain_77&hash=item2a50bc1473)
+
+Das Board:
+ - 2x (http://www.ebay.de/itm/MT7681-serial-Port-WIFI-module-MTK-mediatek-Wireless-Module-with-antenna-/191378277899?pt=LH_DefaultDomain_77&hash=item2c8f08c60b)
 
 Die Station sollte haben:
- - Feinstaub (http://www.exp-tech.de/seeed-studio-grove-dust-sensor) dafür brauch man aber noch die richtige Spannung: (http://www.exp-tech.de/sparkfun-ncp1402-5v-step-up-breakout-prt-10968)
- - Temperatur/Luftfeuchtigkeit (http://www.amazon.de/SparkFun-SEN-10167-Feuchte-und-Temperatur-Sensor-DHT22/dp/B005A9KJ4I)
+ - 2x Feinstaub (http://www.exp-tech.de/seeed-studio-grove-dust-sensor) dafür brauch man aber noch die richtige Spannung: (http://www.exp-tech.de/sparkfun-ncp1402-5v-step-up-breakout-prt-10968)
+ - Temperatur/Luftfeuchtigkeit 2x (http://www.ebay.de/itm/DHT21-AM2301-Digital-Temperature-Humidity-Sensor-SHT11-SHT15-For-Arduino-UNO-R3-/251757454966?pt=LH_DefaultDomain_77&hash=item3a9de9e676)
  - Mikrophon/Lautstärkemessung (http://www.exp-tech.de/adafruit-electret-microphone-amplifier-max4466-with-adjustable-gain)
  - Datenerfassung auf SDCard (optional)
 
-Im besten Fall werden die Daten direkt übertragen, damit bei "Verlust" der "wild" angebrachten Module wenigsten noch die Daten gerettet sind:
-  - Entweder über WLAN und Router in der Nähe mit einem Modul vom Solarboard Anbieter (http://www.exp-tech.de/xbee-module-zb-series-2-2mw-with-wire-antenna-xb24-z7wit-004) oder die günstige und Stromfressendere Variante ESP8266 _(Ebay)_
- - Oder mit sehr vielversprechender neuer Antenne (https://www.rutronik24.com/product/microchip/rn2483-irm/6917341.html) die bis zu 15Km sendet und zurzeit nur in großen Stückzahlen geliefert wird. Kostet dann ab 10 Euro das Stück. Mann könnte aber mal Samples anfordern und die Option auf Abnahme großer Stückzahlen in den Raum schmeißen... ;-)
+Im besten Fall werden die Daten direkt übertragen. Damit bei "Verlust" der "wild" angebrachten Module wenigsten noch die Daten gerettet sind braucht man Sender mit bis zu 1KM Reichweite:
+  - 3x (http://www.ebay.de/itm/400446213622)
+  - 3x (http://www.ebay.de/itm/200932672566)
+Gerne die 3$ Standard Int'l Shipping bei einem Artikel angeben, dann bekommt man alle mit Tracking Nummer.
 
  
 
