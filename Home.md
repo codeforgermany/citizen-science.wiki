@@ -56,15 +56,15 @@ Für die Datenübertragung soll das in der Stadt vorhandene W-LAN des Freifunk P
 
 **Solar/Stromversorgung**
 
-* [ ] 10x 1N 4148 :: Planar Epitaxial Schaltdiode, DO35, 100V, 0,15A
+* [x] 10x 1N 4148 :: Planar Epitaxial Schaltdiode, DO35, 100V, 0,15A
   * 0.02€ http://www.reichelt.de/1N-4148/3/index.html?ARTICLE=1730
 * [ ] 4x Seeed Studio 0.5W Solar Panel
   * 2,50 http://www.exp-tech.de/seeed-studio-0-5w-solar-panel
-* 2x 8 Stück Ni-MH-Akkus
+* [x] 2x 8 Stück Ni-MH-Akkus
   * 11,49€ http://www.amazon.de/AmazonBasics-Vorgeladene-Ni-MH-Akkus-typisch-800%C2%A0mAh/dp/B00CWNMXQW
 * 4x HALTER 4XUM4-QDK
   * ca. 0.40€ http://www.reichelt.de/Batteriehalter-fuer-Micro-Lady/HALTER-4XUM4-QDK/3/index.html?ARTICLE=57126
-* 4x CLIP 9V
+* [x] 4x CLIP 9V
   * ca. 0.25€ http://www.reichelt.de/Batterieclip-fuer-9V/CLIP-9V/3/index.html?ARTICLE=6665
 
 **Node/Mikrocontroller + Datenübertragung**
