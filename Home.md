@@ -62,7 +62,7 @@ Für die Datenübertragung soll das in der Stadt vorhandene W-LAN des Freifunk P
   * 2,50 http://www.exp-tech.de/seeed-studio-0-5w-solar-panel
 * [x] 2x 8 Stück Ni-MH-Akkus
   * 11,49€ http://www.amazon.de/AmazonBasics-Vorgeladene-Ni-MH-Akkus-typisch-800%C2%A0mAh/dp/B00CWNMXQW
-* [ ] 4x HALTER 4XUM4-QDK
+* [x] 4x HALTER 4XUM4-QDK
   * ca. 0.40€ http://www.reichelt.de/Batteriehalter-fuer-Micro-Lady/HALTER-4XUM4-QDK/3/index.html?ARTICLE=57126
 * [x] 4x CLIP 9V
   * ca. 0.25€ http://www.reichelt.de/Batterieclip-fuer-9V/CLIP-9V/3/index.html?ARTICLE=6665
@@ -101,29 +101,29 @@ Für die Datenübertragung soll das in der Stadt vorhandene W-LAN des Freifunk P
 
 **Sensoren**
 
-* 1x Adafruit TSL2561 digitaler Lichtsensor
+* [x] 1x Adafruit TSL2561 digitaler Lichtsensor
   * 5,76€ http://www.exp-tech.de/adafruit-tsl2561-digitaler-lichtsensor
 * [x] 1x DS 18B20 :: Digital Thermometer
   * 1,65€ http://www.reichelt.de/DS-18B20/3/index.html?ARTICLE=58169
-* 1x DHT22
+* [x] 1x DHT22
   * watterott: ca. 11€ http://www.watterott.com/de/DHT22-temperature-humidity-sensor-extras
   * ebay: ca. 5-6€
   * amazon: 7,99€ http://www.amazon.de/SparkFun-SEN-10167-Feuchte-und-Temperatur-Sensor-DHT22/dp/B005A9KJ4I
-* 1x BMP180 Breakout
+* [x] 1x BMP180 Breakout
   * exp-tech: 11,25€ http://www.exp-tech.de/sensoren/barometer/sparkfun-barometric-pressure-sensor-bmp180-breakout-barometer-drucksensor
   * ebay(deutschand): 6,39€ http://www.ebay.de/itm/GY-68-BMP180-BOSCH-Temperature-Pressure-Sensor-Modules-SE01005-/271548668052
-* 1x Adafruit INA219
+* [x] 1x Adafruit INA219
   * exp-tech: 10,95€ http://www.exp-tech.de/sensoren/strom-spannung/adafruit-ina219-high-side-dc-current-sensor-breakout-26v-3-2a-max
-* 1x LDR Fotowiderstand
+* [x] 1x LDR Fotowiderstand
   * exp-tech: 1,50€ http://www.exp-tech.de/sensoren/licht/ldr-fotowiderstand
 
 Für die ersten Tests nicht unbedingt notwendig.
 
-* 1x Weather Meters
+* [ ] 1x Weather Meters
   * ca. 75€ http://www.watterott.com/de/Wetter-Messeinheit
-* 2x MEBP 6-4S :: Modular-Einbaubuchse 6/4, schwarz
+* [x] 2x MEBP 6-4S :: Modular-Einbaubuchse 6/4, schwarz
   * 0.25€ http://www.reichelt.de/MEBP-6-4S/3/index.html?ARTICLE=146058
-* 1x NodeMCU http://www.nodemcu.com/index_en.html
+* [ ] 1x NodeMCU http://www.nodemcu.com/index_en.html
 
 
 ## Feinstaub:
