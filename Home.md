@@ -189,7 +189,7 @@ optional:
 
 ### bitte bestellen:
 - 25 x Feinstaub Sensor PPD42NS für Messgröße PM2.5/PM10<br />-> http://www.aliexpress.com/item/SHINYEI-dust-sensor-PPD42NS-PPD4NS-PPD42NJ-dust-sensor-with-cable/32305336628.html
-- 25 x WLAN, Prozessor ESP8266-01<br />-> http://www.aliexpress.com/snapshot/6651522059.html?orderId=67146016353896
+- 25 x WLAN, Prozessor ESP8266-12<br />-> http://www.aliexpress.com/item/5pcs-esp-12-wifi-module-esp8266-remote-serial-port-wifi-wireless-module-coexistence-wireless-transceiver-module/32254606243.html
 
 Gerne können von Feinstaub Sensor PPD42NS auch mehr bestellt werden, 50? Es geht bei uns ja um die Menge…
 Falls es die große Stückzahl nicht bei dem Händler gibt, hat es noch mehr Händler: http://www.aliexpress.com/wholesale?SearchText=PPD42NS
