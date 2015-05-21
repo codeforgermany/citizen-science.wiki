@@ -161,7 +161,38 @@ Gerne die 3$ Standard Int'l Shipping bei einem Artikel angeben, dann bekommt man
 
 https://www.rutronik24.com/product/microchip/rn2483-irm/6917341.html
 ### Berlin
+
 ### Stuttgart
+In Stuttgart wollen in der Fläche messen. Am Ende sollen es 300 Messknoten sein. Damit können wir sowohl die Hintergrundbelastung als auch die Peaks sichtbar machen. Zusammen mit der LUBW (http://www.lubw.baden-wuerttemberg.de) in Karlsruhe wollen wir einen Standard entwickeln, der den offiziellen Messstationen möglichst nahe kommt. Dadurch wollen wir einen fundierten empirischen Datensatz erhalten. Dabei geht es in erster Linie nicht um 100%-ige Genauigkeit, sondern vielmehr um ein Bild der Gesamtsituation. Durch die Zusammenarbeit mit der LUBW wird aber eine möglichst große Annäherung an reale Messergebnisse angestrebt.
+
+Alle Informationen finden sich auf https://github.com/opendata-stuttgart<br />
+Wiki: https://github.com/opendata-stuttgart/meta/wiki
+
+## API
+https://github.com/opendata-stuttgart/feinstaub-api
+
+## Feinstaub:
+
+### benötigte Bauteile
+Vorraussichtlich für einen Sensor benötigte Bauteile
+
+- ESP8266 (WLAN, Prozessor)
+- PPD42NS (Feinstaub messen)
+- Stromversorgung (MicroUSB/Handy-Netzteil oder Akku)
+- Spannungsregelung (3.3V & 5V)
+- Kleinkram (Käbelchen, Stecker, Lochrasterplatine, Breadboard, ...)
+
+optional:
+- DHT22/SHTxx o.ä. (Temperatur & Luftfeuchtigkeit)
+- BMP180 (Luftdruck, Temperatur(?), Feuchtigkeit(?))
+- MQ135 (Gas-Messung (CO2, etc))
+
+### bitte bestellen:
+- 25 x Feinstaub Sensor PPD42NS für Messgröße PM2.5/PM10<br />-> http://www.aliexpress.com/item/SHINYEI-dust-sensor-PPD42NS-PPD4NS-PPD42NJ-dust-sensor-with-cable/32305336628.html
+- 25 x WLAN, Prozessor ESP8266-01<br />-> http://www.aliexpress.com/snapshot/6651522059.html?orderId=67146016353896
+
+Gerne können von Feinstaub Sensor PPD42NS auch mehr bestellt werden, 50? Es geht bei uns ja um die Menge…
+Falls es die große Stückzahl nicht bei dem Händler gibt, hat es noch mehr Händler: http://www.aliexpress.com/wholesale?SearchText=PPD42NS
 
 ### Leipzig
 #### Projektvorschlag:
