@@ -69,41 +69,41 @@ Für die Datenübertragung soll das in der Stadt vorhandene W-LAN des Freifunk P
 
 **Node/Mikrocontroller + Datenübertragung**
 
-* 4x LP 2950 ACZ3,3
+* [x] 4x LP 2950 ACZ3,3
   * ca. 0.33€ http://www.reichelt.de/LP-2950-ACZ3-3/3/index.html?ARTICLE=122756
-* 2x MCP 1702-3302
+* [x] 2x MCP 1702-3302
   * ca. 0.52€ http://www.reichelt.de/MCP-1702-3302/3/index.html?ARTICLE=90114
-* 2x ESP8266 ESP-01
+* [x] 2x ESP8266 ESP-01
   * 4.99€ https://www.it-wns.de/themes/kategorie/detail.php?artikelid=1123&source=2
   * 5.99€ https://www.ex-store.de/Funk-Netzwerk-Bluetooth/ESP8266/ESP8266-ESP-01-Version-1-WIFI-Wlan2Serial::220.html
-* 4x RFM69CW 868MHz
+* [ ] 4x RFM69CW 868MHz
   * ca. 4.60€ http://www.pollin.de/shop/dt/Njk2OTgxOTk-/Bausaetze_Module/Module/Funkmodul_HOPERF_RFM69CW_868_MHz_TX_RX.html
-* 4x STECKBOARD 1K2V
+* [x] 4x STECKBOARD 1K2V
   * ca. 2,95 http://www.reichelt.de/STECKBOARD-1K2V/3/index.html?ARTICLE=67678
-* 4x ATMEGA 328P-PU
+* [x] 4x ATMEGA 328P-PU
   * 2,65€ http://www.reichelt.de/ATMEGA-328P-PU/3/index.html?ARTICLE=119685
-* 4x 4,0000-HC49U-S
+* [x] 4x 4,0000-HC49U-S
   * 0.13€ http://www.reichelt.de/Quarze/4-0000-HC49U-S/3/index.html?ARTICLE=32837
-* 4x 8,0000-HC49U-S
+* [x] 4x 8,0000-HC49U-S
   * 0.15€ http://www.reichelt.de/Quarze/8-0000-HC49U-S/3/index.html?ARTICLE=32845
-* 8x KERKO 22P
+* [x] 8x KERKO 22P
   * 0,05€ http://www.reichelt.de/Scheiben/KERKO-22P/3/index.html?ARTICLE=9281
-* 4x KERKO 47N
+* [x] 4x KERKO 47N
   * 0,07€ http://www.reichelt.de/Scheiben/KERKO-47N/3/index.html?ARTICLE=9296
-* 20x KERKO 100N
+* [x] 20x KERKO 100N
   * 0,07€ http://www.reichelt.de/Scheiben/KERKO-100N/3/index.html?ARTICLE=9265
-* 20x METALL 4,70K
+* [x] 20x METALL 4,70K
   * 0,049€ http://www.reichelt.de/1-4W-1-1-00-k-Ohm-9-76-k-Ohm/METALL-4-70K/3/index.html?ARTICLE=11784
-* 20x METALL 10,0K
+* [x] 20x METALL 10,0K
   * 0,049€ http://www.reichelt.de/1-4W-1-10-0-k-Ohm-95-3-k-Ohm/METALL-10-0K/3/index.html?ARTICLE=11449
-* 4x RAD 10/35
+* [x] 4x RAD 10/35
   * 0,04€ http://www.reichelt.de/Elkos-radial-85-C/RAD-10-35/3/index.html?ARTICLE=23716
 
 **Sensoren**
 
 * 1x Adafruit TSL2561 digitaler Lichtsensor
   * 5,76€ http://www.exp-tech.de/adafruit-tsl2561-digitaler-lichtsensor
-* 1x DS 18B20 :: Digital Thermometer
+* [x] 1x DS 18B20 :: Digital Thermometer
   * 1,65€ http://www.reichelt.de/DS-18B20/3/index.html?ARTICLE=58169
 * 1x DHT22
   * watterott: ca. 11€ http://www.watterott.com/de/DHT22-temperature-humidity-sensor-extras
