@@ -56,9 +56,9 @@ Für die Datenübertragung soll das in der Stadt vorhandene W-LAN des Freifunk P
 
 **Solar/Stromversorgung**
 
-* 10x 1N 4148 :: Planar Epitaxial Schaltdiode, DO35, 100V, 0,15A
+* [ ] 10x 1N 4148 :: Planar Epitaxial Schaltdiode, DO35, 100V, 0,15A
   * 0.02€ http://www.reichelt.de/1N-4148/3/index.html?ARTICLE=1730
-* 4x Seeed Studio 0.5W Solar Panel
+* [ ] 4x Seeed Studio 0.5W Solar Panel
   * 2,50 http://www.exp-tech.de/seeed-studio-0-5w-solar-panel
 * 2x 8 Stück Ni-MH-Akkus
   * 11,49€ http://www.amazon.de/AmazonBasics-Vorgeladene-Ni-MH-Akkus-typisch-800%C2%A0mAh/dp/B00CWNMXQW
