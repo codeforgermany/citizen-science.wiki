@@ -76,7 +76,7 @@ Für die Datenübertragung soll das in der Stadt vorhandene W-LAN des Freifunk P
 * [x] 2x ESP8266 ESP-01
   * 4.99€ https://www.it-wns.de/themes/kategorie/detail.php?artikelid=1123&source=2
   * 5.99€ https://www.ex-store.de/Funk-Netzwerk-Bluetooth/ESP8266/ESP8266-ESP-01-Version-1-WIFI-Wlan2Serial::220.html
-* [ ] 4x RFM69CW 868MHz
+* [x] 4x RFM69CW 868MHz
   * ca. 4.60€ http://www.pollin.de/shop/dt/Njk2OTgxOTk-/Bausaetze_Module/Module/Funkmodul_HOPERF_RFM69CW_868_MHz_TX_RX.html
 * [x] 4x STECKBOARD 1K2V
   * ca. 2,95 http://www.reichelt.de/STECKBOARD-1K2V/3/index.html?ARTICLE=67678
